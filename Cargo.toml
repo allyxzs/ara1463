@@ -1,0 +1,18 @@
+[package]
+name = "ara1463"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1463 GPS and Navigation Lab - local 2D satellite trilateration lab, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1463"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1463"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
