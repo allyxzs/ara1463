@@ -1,0 +1,9 @@
+{
+  "satellites": [
+    { "name": "SV-01", "x": -400, "y": 300, "pseudorange": 580.424 },
+    { "name": "SV-02", "x": 500, "y": 350, "pseudorange": 479.954 },
+    { "name": "SV-03", "x": 450, "y": -300, "pseudorange": 518.789 },
+    { "name": "SV-04", "x": -350, "y": -280, "pseudorange": 606.730 },
+    { "name": "SV-05", "x": 0, "y": 600, "pseudorange": 549.667 }
+  ]
+}
